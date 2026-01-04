@@ -1,5 +1,3 @@
-# 📘 03 – InkFrame Autostart Design
-
 InkFrame was conceived as a fully autonomous, time-aware image display running on a Kindle 4, without relying on user interaction, UI components, or external launchers.
 
 This page documents the intended system design before tooling limitations and firmware behavior dictated a change in approach.
